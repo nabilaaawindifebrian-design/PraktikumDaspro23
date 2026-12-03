@@ -4,7 +4,8 @@ public class BioskopWithScanner23 {
         Scanner sc = new Scanner(System.in);
       
         String[][] penonton = new String[4][2];
-        int pilihan;
+        int pilihan, baris, kolom;
+        String nama;
 
         do{
             System.out.println("=====MENU BIOSKOP====");
@@ -16,24 +17,33 @@ public class BioskopWithScanner23 {
             sc.nextLine();
 
             switch (pilihan) {
+
                 case 1:
-                    System.out.println("Masukkan nama: ");
-                    String nama = sc.nextLine();
-                    
-                    System.out.println("Masukkan baris: ");
-                    int baris = sc.nextInt();
+                    System.out.print("Masukkan nama: ");
+                    nama = sc.nextLine();
 
-                    System.out.println("Masukkan kolom: ");
-                    int kolom = sc.nextInt();
-                    sc.nextLine();
+                    boolean valid = false;
 
-                    if (baris < 1|| baris >4 || kolom < 1 || kolom >2) {
-                        System.out.println("Nomor kursi tidak tersedia");
-                    } else{
-                       System.out.println(penonton[baris-1][kolom-1]=nama);
-                       System.out.println("Data berhasil disimpan");
+                    while (!valid) {     
+                      System.out.print("Masukkan baris:");
+                      baris = sc.nextInt();
+
+                      System.out.print("Masukkan kolom: ");
+                      kolom = sc.nextInt();
+                      sc.nextLine();
+
+                        if (baris < 1 || baris > 4 || kolom < 1 || kolom > 2) {
+                            System.out.println("Nomor kursi tidak tersedia!");
+                        } else if (penonton[baris - 1][kolom - 1] != null) {
+                            System.out.println("Kursi sudah terisi penonton lain!");
+                        } else {
+                            penonton[baris - 1][kolom - 1] = nama;
+                            valid = true;
+                            System.out.println("Data berhasil disimpan.");
+                        }
                     }
                     break;
+                
                 case 2:
                     System.out.println("Daftar penonton:");
                     for (int i = 0; i < penonton.length; i++) {
