@@ -49,7 +49,7 @@ public class BioskopWithScanner23 {
                     for (int i = 0; i < penonton.length; i++) {
                         for (int j = 0; j < penonton[i].length; j++) {
                             if (penonton[i][j]==null) {
-                            System.out.println("Penonton pada baris ke-"+(i+1) +": *");
+                                System.out.println("Penonton pada baris ke-"+(i+1) +": *");
                             } else{
                                 System.out.println("Penonton pada baris ke-"+(i+1) +": "+ penonton[i][j]);
                             }
