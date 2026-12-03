@@ -29,8 +29,6 @@ public class BioskopWithScanner23 {
 
                     if (baris < 1|| baris >4 || kolom < 1 || kolom >2) {
                         System.out.println("Nomor kursi tidak tersedia");
-                    } else if(penonton[baris-1][kolom-1]!=null){
-                        System.out.println("Kursi sudah terisi");
                     } else{
                        System.out.println(penonton[baris-1][kolom-1]=nama);
                        System.out.println("Data berhasil disimpan");
