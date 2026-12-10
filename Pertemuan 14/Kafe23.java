@@ -31,6 +31,9 @@ public class Kafe23 {
     } else {
         System.out.println("Kode promo invalid");
     }
+    if (isMember){
+        diskon = diskon + (total * 10 / 100);
+    }
     return diskon;
     }
     
