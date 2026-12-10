@@ -23,6 +23,9 @@ public class BankSampah23 {
         }
         return total;
     }
+    static double hitungSaldo(double berat, double hargaPerKg) {
+        return berat * hargaPerKg;
+    }
     public static void main(String[] args) {
 
     }
