@@ -1,7 +1,6 @@
 import java.util.Scanner;
 public class BankSampah23 {
     static Scanner sc = new Scanner(System.in);
-    }
     static double[] inputSetoran(int n) {
         double[] setoran = new double[n];
 
@@ -11,8 +10,13 @@ public class BankSampah23 {
         }
         return setoran;
     }
-
+    static void tampilSetoran(double[] setoran) {
+        System.out.println("=== Data Setoran ===");
+        for (int i = 0; i < setoran.length; i++) {
+            System.out.println("Nasabah ke-" + (i + 1) + ": " + setoran[i] + " kg");
+        }
+    }
     public static void main(String[] args) {
 
     }
-
+}
