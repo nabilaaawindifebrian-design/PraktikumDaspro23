@@ -46,6 +46,13 @@ public class Kafe23 {
         System.out.print("Masukkan jumlah item yang ingin dipesan: ");
         int banyakItem = sc.nextInt();
         int totalBayar = hitungTotalHarga23(pilihanMenu, banyakItem);
-        System.out.println("Total harga untuk pesanan Anda: Rp" + totalBayar);
+        System.out.print("Masukkan kode promo: ");
+        String kodePromo = sc.next();
+        int diskon = hitungDiskon(totalBayar, kodePromo, true);
+        int totalAkhir = totalBayar - diskon;
+        System.out.println("Total harga       : Rp" + totalBayar);
+        System.out.println("Diskon            : Rp" + diskon);
+        System.out.println("Total yang dibayar: Rp" + totalAkhir);
+        
     }
 }
